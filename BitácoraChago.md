@@ -1,4 +1,4 @@
-**Welcome to "La Mejor Bitácora" **
+Welcome to "La Mejor Bitácora Existente" wiki!
 
 ***
      21/09/2020
