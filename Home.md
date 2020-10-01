@@ -1,1 +1,1 @@
-![4LineLogo](https://user-images.githubusercontent.com/38998436/94749803-ef734a80-0341-11eb-936e-860999732396.png)
+![bigLogo](https://user-images.githubusercontent.com/38998436/94760520-f9a44180-035f-11eb-8584-c845b8f4d08d.png)
